@@ -6,8 +6,7 @@ const englishText = translatedText.map((element) => element.textContent);
 const englishLabels = translatedLabels.map((element) => element.getAttribute("aria-label"));
 const englishLinks = translatedLinks.map((link) => link.getAttribute("href"));
 const languageKey = "luna-language";
-const browserLanguage = navigator.languages?.[0] ?? navigator.language;
-let selectedLanguage = /^pt(?:-|$)/i.test(browserLanguage) ? "pt-BR" : "en";
+let selectedLanguage = "pt-BR";
 
 try {
   const savedLanguage = localStorage.getItem(languageKey);
