@@ -1176,6 +1176,7 @@ body:has(> .site-footer) {
 @media (min-width: 56rem) {
   .subpage-card--with-action { grid-template-columns: 1fr auto; gap: 2.5rem; }
 }
+.apoio-acoes { display: flex; flex-direction: column; gap: .75rem; align-items: stretch; }
 .subpage-card .apoio-nota { margin-top: .6rem; color: var(--luna-muted); font-size: .9375rem; }
 .sobre-card h3 { margin-top: var(--luna-space-5); margin-bottom: .35rem; }
 .sobre-proximos-passos { margin: .65rem 0 .25rem; font-size: 1rem; }
