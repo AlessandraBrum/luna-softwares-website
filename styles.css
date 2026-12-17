@@ -1178,6 +1178,7 @@ body:has(> .site-footer) {
 }
 .apoio-acoes { display: flex; flex-direction: column; gap: .75rem; align-items: stretch; }
 .subpage-card .apoio-nota { margin-top: .6rem; color: var(--luna-muted); font-size: .9375rem; }
+.subpage-card .apoio-nota a { text-decoration: underline; text-underline-offset: .2em; }
 .sobre-card h3 { margin-top: var(--luna-space-5); margin-bottom: .35rem; }
 .sobre-proximos-passos { margin: .65rem 0 .25rem; font-size: 1rem; }
 .sobre-card-links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: .5rem; }
